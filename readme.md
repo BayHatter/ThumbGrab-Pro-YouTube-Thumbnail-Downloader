@@ -38,8 +38,8 @@ Whether you're a content creator, designer, researcher, or someone who regularly
 ThumbGrab Pro is being prepared for the following browsers:
 
 - **Google Chrome:** Coming Soon
-- **Mozilla Firefox:** Coming Soon
-- **Microsoft Edge:** Coming Soon
+- **Mozilla Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/thumbgrab-thumbnail-download/)
+- **Microsoft Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/thumbgrab-pro-%E2%80%93-thumbnail/jdbdkccodnpijlakfppbkbnfcgpiloha)
 
 ## Screenshots
 ![Screenshot](https://raw.githubusercontent.com/BayHatter/ThumbGrab-Pro-YouTube-Thumbnail-Downloader/main/Screenshot_1.png)
